@@ -4,6 +4,29 @@
     font-family: "Roboto";
 }
 
+table {
+    margin-top: 20px;
+}
+
+td {
+    border-spacing: 0;
+    padding: 5px;
+}
+
+table, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+.trash-container {
+    text-align: center;
+    vertical-align: center;
+}
+
+.read {
+    text-align: center;
+}
+
 #new-book {
     padding: 10px 20px;
     background-color: #2174da;
@@ -31,4 +54,28 @@
     color: white;
     background-color: #2174da;
     border-radius: 10px;
+}
+
+#books-table {
+    display: none;
+    margin-left: 15px;
+}
+
+#books-table thead {
+    font-weight: bold;
+}
+
+#books-table img {
+    width: 20px;
+    height: 20px;
+}
+
+#display-table button {
+    padding: 10px 20px;
+    background-color: #2174da;
+    color: white;
+    border-radius: 30px;
+    font-size: 20px;
+    margin-top: 15px;
+    margin-left: 15px;
 }
